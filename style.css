@@ -1,0 +1,13 @@
+/* p{
+    color: blue;
+    font-size: 16px;
+} */
+
+
+div{
+    box-sizing: content-box;
+    padding: 10px;
+    border: 1px solid red;
+    height: 400;
+    width:500px;
+}
